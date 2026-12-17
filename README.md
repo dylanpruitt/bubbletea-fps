@@ -3,6 +3,6 @@ This is a port of [a simple 3D renderer for the terminal](https://github.com/One
 
 You can move/look around using WASD.
 
-[screenshot](screenshot.png)
+![screenshot](screenshot.png)
 
 To run this project locally, download and run `go run main.go`.
